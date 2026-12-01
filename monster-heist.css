@@ -1,0 +1,6 @@
+body{background:#141228;color:#e6e4f0;font-family:system-ui,sans-serif;line-height:1.5;margin:0;padding:1rem}
+main{max-width:40rem;margin:0 auto}
+h1,h2{color:#fff;font-weight:600}
+a{color:#d4b8ff;display:inline-block;min-height:44px;padding:0.5rem 0;text-decoration:underline}
+a:focus{outline:2px solid #fff;outline-offset:2px}
+.notice{background:#2a2640;padding:.75rem 1rem;border-radius:8px;margin-bottom:1.5rem;font-weight:600}
